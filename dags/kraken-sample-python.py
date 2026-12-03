@@ -12,11 +12,11 @@ with DAG(
         "retries": 2,
         "retry_delay": timedelta(minutes=5),
     },
-    tags=["kraken", 'commit:254f8755f872c7d97d6ef81881efb709d41623b2'],
+    tags=["kraken", 'commit:ade2a42a1d5951e253b481093151ccb2b871a31f'],
 ):
     DockerOperator(
         task_id="run_job",
-        image='ghcr.io/kraken-groupe-9/kraken-sample-python:254f8755f872c7d97d6ef81881efb709d41623b2',
+        image='ghcr.io/kraken-groupe-9/kraken-sample-python:ade2a42a1d5951e253b481093151ccb2b871a31f',
         execution_timeout=timedelta(minutes=30),
         mount_tmp_dir=False,
         auto_remove="success",
